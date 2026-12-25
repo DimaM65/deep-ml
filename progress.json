@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:09:19.817Z",
+  "generated_at": "2026-12-25T23:35:19.592Z",
   "items": {
     "intuition:match-score": {
       "kind": "intuition",
@@ -98,6 +98,17 @@
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-12-25T14:09:18.795Z",
       "last_pushed_at": "2026-12-25T14:09:18.795Z"
+    },
+    "math:32": {
+      "kind": "math",
+      "id": "32",
+      "title": "Softmax and Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/32",
+      "path": "math/0032-softmax-and-cross-entropy",
+      "first_solved_at": "2026-12-25T23:35:18.588Z",
+      "last_pushed_at": "2026-12-25T23:35:18.588Z"
     }
   }
 }
